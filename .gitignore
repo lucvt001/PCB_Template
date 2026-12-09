@@ -50,3 +50,10 @@ pcb/.history
 .pcba-workflow/pos.csv
 .pcba-workflow/reviews/**/export*/
 .pcba-workflow/env.json
+
+# Python venv and caches for mechanical/scripts
+mechanical/scripts/.venv/
+__pycache__/
+
+# Board STEP exports (large, generated): attach to the GitHub release instead
+mechanical/*.step
